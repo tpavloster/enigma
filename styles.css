@@ -536,6 +536,17 @@ section[id] {
     letter-spacing: 0.5px;
 }
 
+.gallery-credit {
+    margin: 48px 0 0;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-muted);
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    color: var(--sub-text);
+}
+
 /* Lightbox Modal */
 .lightbox {
     padding: 0;
