@@ -20,6 +20,7 @@ const translations = {
         "copy-btn": "Copy",
         "copied-btn": "Copied",
         "clear-btn": "Clear",
+        "reset-btn": "Reset Settings",
         "footer-text": "WOODEN ENIGMA CIPHER MACHINE • HISTORICAL SIMULATOR",
         "link-home": "Home",
         "link-history": "History",
@@ -86,6 +87,7 @@ const translations = {
         "copy-btn": "Копіювати",
         "copied-btn": "Скопійовано",
         "clear-btn": "Очистити",
+        "reset-btn": "Скинути налаштування",
         "footer-text": "ДЕРЕВ'ЯНА МАШИНА ЕНІГМА • ІСТОРИЧНИЙ СИМУЛЯТОР",
         "link-home": "Головна",
         "link-history": "Історія",
@@ -152,6 +154,7 @@ const translations = {
         "copy-btn": "Kopiuj",
         "copied-btn": "Skopiowano",
         "clear-btn": "Wyczyść",
+        "reset-btn": "Resetuj ustawienia",
         "footer-text": "DREWNIANA MASZYNA ENIGMA • SYMULATOR HISTORYCZNY",
         "link-home": "Strona Główna",
         "link-history": "Historia",
@@ -466,6 +469,20 @@ function updateThemeIcon() {
 function clearTape() {
     document.getElementById('messageTape').innerText = "|";
     saveState();
+}
+
+function resetSettings() {
+    state = [
+        { position: 0, ringSetting: 0, rotorIdx: 0 },
+        { position: 0, ringSetting: 0, rotorIdx: 1 },
+        { position: 0, ringSetting: 0, rotorIdx: 2 }
+    ];
+    plugboard = {};
+    plugboardSelection = null;
+    turnOffLamp();
+    const tape = document.getElementById('messageTape');
+    if (tape) tape.innerText = "|";
+    updateRotorUI();
 }
 
 function copyTape() {
