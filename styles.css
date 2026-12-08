@@ -1165,6 +1165,90 @@ section[id] {
     opacity: 0.85;
 }
 
+/* Partners Section */
+.partners-section {
+    padding: 100px 20px;
+    background-color: var(--bg-color);
+    border-top: 1px solid var(--border-muted);
+    display: flex;
+    justify-content: center;
+}
+
+.partners-content {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+}
+
+.partners-content h2 {
+    font-size: 24px;
+    letter-spacing: 12px;
+    color: var(--sub-text);
+    margin: 0 0 50px;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.partners-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 28px;
+    border: 1px solid var(--border-muted);
+    text-decoration: none;
+    color: var(--text-color);
+    width: 100%;
+    max-width: 340px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.partner-card:hover {
+    border-color: var(--border-main);
+    transform: translateY(-3px);
+}
+
+.partner-logo {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    display: block;
+    filter: grayscale(0.35);
+    transition: filter 0.3s ease;
+}
+
+.partner-card:hover .partner-logo {
+    filter: grayscale(0);
+}
+
+.partner-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.partner-info h3 {
+    margin: 0;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.partner-info span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--sub-text);
+}
+
 /* Contacts Section */
 .contacts-section {
     padding: 100px 20px;
@@ -1283,8 +1367,15 @@ section[id] {
     .simulator-section,
     .project-section,
     .gallery-section,
-    .order-section {
+    .order-section,
+    .partners-section {
         padding: 80px 15px;
+    }
+
+    .partners-content h2 {
+        font-size: 18px;
+        letter-spacing: 6px;
+        margin-bottom: 36px;
     }
 
     .order-content h2 {
