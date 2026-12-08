@@ -14,13 +14,52 @@ const translations = {
         "project-p1": "While many Enigma replicas exist across the globe, most rely on modern microchips or microcontrollers. I set out to build something different: a purely mechanical and electrical model that remains strictly faithful to the original engineering, crafted from wood and analog components.",
         "project-p2": "There is no Arduino, Raspberry Pi, or any digital logic inside this machine. Every electrical path and rotor movement is entirely mechanical. Replicating this tactile logic required months of precision work, manually soldering every connection to mirror the authentic 1940s technology.",
         "project-p3": "This journey was a labor of love, and today the physical model is fully operational and mimics the original machine's behavior perfectly. Below you will find a digital simulator as a tribute to that mechanical build—connecting the physical wood and wires to the modern screen.",
-        "simulator-title": "ENIGMA CYPHER SIMULATOR",
+        "simulator-title": "ENIGMA CIPHER SIMULATOR",
+        "label-ring": "Ring",
+        "label-pos": "Pos",
+        "copy-btn": "Copy",
+        "copied-btn": "Copied",
         "clear-btn": "Clear",
         "footer-text": "WOODEN ENIGMA CIPHER MACHINE • HISTORICAL SIMULATOR",
         "link-home": "Home",
         "link-history": "History",
         "link-project": "Project",
+        "link-gallery": "Gallery",
         "link-simulator": "Simulator",
+        "link-order": "Order",
+        "order-title": "OWN A PIECE OF HISTORY",
+        "order-intro": "Each wooden Enigma machine is built to order by hand in small batches. You can reserve one directly with me for the best terms, or order through my official Etsy shop.",
+        "order-direct-badge": "RECOMMENDED • DIRECT",
+        "order-direct-title": "DIRECT FROM THE MAKER",
+        "order-direct-desc": "Working directly is the best way to commission your machine. No marketplace fees, direct communication throughout the build, and room for personal customization.",
+        "order-direct-perk1": "Better price without platform commissions",
+        "order-direct-perk2": "Custom engraving & build preferences",
+        "order-direct-perk3": "Direct updates & personal shipping arrangement",
+        "order-direct-cta": "INQUIRE BY EMAIL",
+        "order-etsy-badge": "MARKETPLACE",
+        "order-etsy-title": "ORDER ON ETSY",
+        "order-etsy-desc": "Prefer standard online checkout? My replicas are also listed in my official ScienceStory shop on Etsy with built-in marketplace checkout.",
+        "order-etsy-perk1": "Standard Etsy checkout & buyer protection",
+        "order-etsy-perk2": "View current listings & shop reviews",
+        "order-etsy-perk3": "International shipping via Etsy",
+        "order-etsy-cta": "VISIT SCIENCESTORY ON ETSY",
+        "gallery-title": "GALLERY",
+        "filter-all": "All",
+        "filter-exterior": "Exterior",
+        "filter-mechanics": "Mechanics",
+        "filter-action": "In Action",
+        "cap-1": "Finished wooden Enigma under a desk lamp",
+        "cap-2": "Open rotor bay with three active wheels",
+        "cap-3": "Encrypting a message on the mechanical keyboard",
+        "cap-4": "Complete set of five handcrafted wooden rotors",
+        "cap-5": "Front Steckerbrett plugboard with patch cables",
+        "cap-6": "Open wooden carrying case with engraved front lid",
+        "cap-7": "Internal spindle, reflector contacts, and wooden gears",
+        "cap-8": "Close-up of the QWERTZ keyboard and glowing lampboard",
+        "cap-9": "Bare wooden chassis with analog plugboard wiring",
+        "cap-10": "Custom wooden enclosure with hinged lid",
+        "cap-11": "Testing tactile key travel and mechanical stepping",
+        "cap-12": "Desk setup with spare rotors ready for swapping",
         "link-instagram": "Instagram",
         "link-contact": "Contact",
         "contacts-title": "CONTACTS",
@@ -42,12 +81,51 @@ const translations = {
         "project-p2": "Всередині цієї машини немає ні Arduino, ні Raspberry Pi, ні будь-якої іншої цифрової логіки. Кожен шлях електричного сигналу та рух ротора є повністю механічними. Відтворення цієї тактильної логіки вимагало місяців точної роботи, паяння кожного з’єднання вручну, щоб відобразити автентичні технології 1940-х років.",
         "project-p3": "Ця подорож була справою всього життя, і сьогодні механічна модель повністю справна і бездоганно імітує поведінку оригінальної машини. Нижче ви знайдете цифровий симулятор як данину цій механічній конструкції — зв’язок справжнього дерева та дротів із сучасним екраном.",
         "simulator-title": "СИМУЛЯТОР ШИФРУВАЛЬНИКА ЕНІГМИ",
+        "label-ring": "Кільце",
+        "label-pos": "Поз.",
+        "copy-btn": "Копіювати",
+        "copied-btn": "Скопійовано",
         "clear-btn": "Очистити",
         "footer-text": "ДЕРЕВ'ЯНА МАШИНА ЕНІГМА • ІСТОРИЧНИЙ СИМУЛЯТОР",
         "link-home": "Головна",
         "link-history": "Історія",
         "link-project": "Проект",
+        "link-gallery": "Галерея",
         "link-simulator": "Симулятор",
+        "link-order": "Замовити",
+        "order-title": "ПРИДБАТИ ВЛАСНУ ЕНІГМУ",
+        "order-intro": "Кожна дерев'яна машина «Енігма» виготовляється вручну на замовлення в обмеженій кількості. Ви можете замовити її напряму в мене на найкращих умовах або оформити покупку через мій магазин на Etsy.",
+        "order-direct-badge": "РЕКОМЕНДОВАНО • НАПРЯМУ",
+        "order-direct-title": "НАПРЯМУ ВІД МАЙСТРА",
+        "order-direct-desc": "Пряме звернення — найвигідніший і найзручніший спосіб замовити машину. Без комісій маркетплейсів, із живим спілкуванням під час виготовлення та можливістю персоналізації.",
+        "order-direct-perk1": "Вигідніша ціна без комісій майданчиків",
+        "order-direct-perk2": "Індивідуальне гравіювання та побажання до збірки",
+        "order-direct-perk3": "Прямі оновлення процесу та узгодження доставки",
+        "order-direct-cta": "НАПИСАТИ НА ПОШТУ",
+        "order-etsy-badge": "МАРКЕТПЛЕЙС",
+        "order-etsy-title": "ЗАМОВИТИ НА ETSY",
+        "order-etsy-desc": "Віддаєте перевагу стандартному онлайн-замовленню? Мої репліки також представлені в офіційному магазині ScienceStory на Etsy.",
+        "order-etsy-perk1": "Стандартна оплата та захист покупця Etsy",
+        "order-etsy-perk2": "Актуальні оголошення та відгуки покупців",
+        "order-etsy-perk3": "Міжнародна доставка через платформу Etsy",
+        "order-etsy-cta": "ВІДКРИТИ SCIENCESTORY НА ETSY",
+        "gallery-title": "ГАЛЕРЕЯ",
+        "filter-all": "Усі",
+        "filter-exterior": "Корпус",
+        "filter-mechanics": "Механіка",
+        "filter-action": "В роботі",
+        "cap-1": "Готова дерев'яна Енігма під настільною лампою",
+        "cap-2": "Відкритий відсік роторів із трьома колесами на осі",
+        "cap-3": "Шифрування повідомлення на механічній клавіатурі",
+        "cap-4": "Повний комплект із п'яти дерев'яних роторів ручної роботи",
+        "cap-5": "Передня комутаційна панель (Steckerbrett) із проводами",
+        "cap-6": "Відкритий дерев'яний футляр із гравіюванням на кришці",
+        "cap-7": "Внутрішня вісь, контакти рефлектора та дерев'яні шестерні",
+        "cap-8": "Крупний план клавіатури QWERTZ та підсвіченої панелі ламп",
+        "cap-9": "Корпус без футляра з аналоговою розводкою комутаційної панелі",
+        "cap-10": "Дерев'яний футляр ручної роботи з відкидною кришкою",
+        "cap-11": "Перевірка ходу клавіш і механічного крокування роторів",
+        "cap-12": "Робочий стіл із запасними роторами для швидкої заміни",
         "link-instagram": "Інстаграм",
         "link-contact": "Зв'язок",
         "contacts-title": "ЗВ'ЯЗОК",
@@ -69,12 +147,51 @@ const translations = {
         "project-p2": "Wewnątrz tej maszyny nie ma Arduino, Raspberry Pi ani żadnej logiki cyfrowej. Każda ścieżka elektryczna i ruch wirnika są całkowicie mechaniczne. Odtworzenie tej taktylnej logiki wymagało miesięcy precyzyjnej pracy, ręcznego lutowania każdego połączenia, aby odzwierciedlić autentyczną technologię z lat 40. XX wieku.",
         "project-p3": "Ta podróż była dziełem pasji i dziś model mechaniczny jest w pełni sprawny i idealnie naśladuje zachowanie oryginalnej maszyny. Poniżej znajduje się cyfrowy symulator jako hołd dla tej mechanicznej konstrukcji — łączący fizyczne drewno i przewody z nowoczesnym ekranem.",
         "simulator-title": "SYMULATOR SZYFROWANIA ENIGMY",
+        "label-ring": "Pierścień",
+        "label-pos": "Poz.",
+        "copy-btn": "Kopiuj",
+        "copied-btn": "Skopiowano",
         "clear-btn": "Wyczyść",
         "footer-text": "DREWNIANA MASZYNA ENIGMA • SYMULATOR HISTORYCZNY",
         "link-home": "Strona Główna",
         "link-history": "Historia",
         "link-project": "Projekt",
+        "link-gallery": "Galeria",
         "link-simulator": "Symulator",
+        "link-order": "Zamów",
+        "order-title": "ZAMÓW WŁASNĄ ENIGMĘ",
+        "order-intro": "Każda drewniana maszyna Enigma powstaje ręcznie na zamówienie w krótkich seriach. Możesz zamówić ją bezpośrednio u mnie na najlepszych warunkach lub skorzystać z mojego oficjalnego sklepu na Etsy.",
+        "order-direct-badge": "POLECANE • BEZPOŚREDNIO",
+        "order-direct-title": "BEZPOŚREDNIO OD TWÓRCY",
+        "order-direct-desc": "Bezpośredni kontakt to najlepszy sposób na zamówienie własnego egzemplarza. Bez prowizji platform, z osobistym kontaktem na każdym etapie budowy i możliwością personalizacji.",
+        "order-direct-perk1": "Korzystniejsza cena bez prowizji pośredników",
+        "order-direct-perk2": "Indywidualny grawer i personalizacja wykonania",
+        "order-direct-perk3": "Bezpośrednie aktualizacje i indywidualna wysyłka",
+        "order-direct-cta": "NAPISZ E-MAIL",
+        "order-etsy-badge": "PLATFORMA",
+        "order-etsy-title": "ZAMÓW NA ETSY",
+        "order-etsy-desc": "Wolisz standardowe zakupy online? Moje repliki są również dostępne w oficjalnym sklepie ScienceStory na Etsy.",
+        "order-etsy-perk1": "Standardowa płatność i ochrona kupującego Etsy",
+        "order-etsy-perk2": "Aktualne oferty i opinie klientów",
+        "order-etsy-perk3": "Wysyłka międzynarodowa przez Etsy",
+        "order-etsy-cta": "ODWIEDŹ SCIENCESTORY NA ETSY",
+        "gallery-title": "GALERIA",
+        "filter-all": "Wszystkie",
+        "filter-exterior": "Obudowa",
+        "filter-mechanics": "Mechanika",
+        "filter-action": "W działaniu",
+        "cap-1": "Gotowa drewniana Enigma pod lampą biurkową",
+        "cap-2": "Otwarta komora wirników z trzema aktywnymi kołami",
+        "cap-3": "Szyfrowanie wiadomości na mechanicznej klawiaturze",
+        "cap-4": "Komplet pięciu ręcznie wykonanych drewnianych wirników",
+        "cap-5": "Przednia łącznica wtyczkowa (Steckerbrett) z kablami",
+        "cap-6": "Otwarta drewniana skrzynka z grawerowaną przednią pokrywą",
+        "cap-7": "Wewnętrzna oś, styki bębna odwracającego i drewniane zębatki",
+        "cap-8": "Zbliżenie klawiatury QWERTZ i podświetlanej tablicy lampek",
+        "cap-9": "Drewniany korpus bez skrzynki z analogowym okablowaniem",
+        "cap-10": "Drewniana obudowa na zawiasach wykonana na zamówienie",
+        "cap-11": "Testowanie skoku klawiszy i mechanicznego obrotu wirników",
+        "cap-12": "Stanowisko na biurku z zapasowymi wirnikami do wymiany",
         "link-instagram": "Instagram",
         "link-contact": "Kontakt",
         "contacts-title": "KOMUNIKACJA",
@@ -121,17 +238,21 @@ function saveState() {
 function loadState() {
     const saved = localStorage.getItem('enigma-full-state');
     if (saved) {
-        const data = JSON.parse(saved);
-        if (data.state) state = data.state;
-        if (data.plugboard) plugboard = data.plugboard;
-        if (data.theme === 'light') document.body.classList.add('light-theme');
-        if (data.lang) {
-            currentLang = data.lang;
-            updateLanguageUI();
-        }
-        if (data.tape) {
-            const tape = document.getElementById('messageTape');
-            if (tape) tape.innerText = data.tape;
+        try {
+            const data = JSON.parse(saved);
+            if (Array.isArray(data.state) && data.state.length === 3) state = data.state;
+            if (data.plugboard && typeof data.plugboard === 'object') plugboard = data.plugboard;
+            if (data.theme === 'light') document.body.classList.add('light-theme');
+            if (data.lang && translations[data.lang]) {
+                currentLang = data.lang;
+                updateLanguageUI();
+            }
+            if (typeof data.tape === 'string' && data.tape.length > 0) {
+                const tape = document.getElementById('messageTape');
+                if (tape) tape.innerText = data.tape;
+            }
+        } catch (err) {
+            localStorage.removeItem('enigma-full-state');
         }
     }
 }
@@ -145,7 +266,13 @@ function changeRotorPos(rotorNum, direction) {
 }
 
 function setRotorType(rotorNum, typeIdx) {
-    state[rotorNum].rotorIdx = parseInt(typeIdx);
+    const newIdx = parseInt(typeIdx, 10);
+    const oldIdx = state[rotorNum].rotorIdx;
+    const duplicateSlot = state.findIndex((r, idx) => idx !== rotorNum && r.rotorIdx === newIdx);
+    if (duplicateSlot !== -1) {
+        state[duplicateSlot].rotorIdx = oldIdx;
+    }
+    state[rotorNum].rotorIdx = newIdx;
     updateRotorUI();
 }
 
@@ -302,21 +429,25 @@ function passThroughRotor(index, rotorNum, forward) {
 }
 
 function turnOffLamp() {
-    document.querySelectorAll('.active').forEach(lamp => lamp.classList.remove('active'));
+    document.querySelectorAll('.lamp.active').forEach(lamp => lamp.classList.remove('active'));
 }
 
 function rotateRotors() {
-    let stepNext = true;
-    for (let i = 0; i < 3; i++) {
-        if (stepNext) {
-            const turnoverPoint = rotorInventory[state[i].rotorIdx].defaultTurnover;
-            const atTurnover = (state[i].position === turnoverPoint);
-            state[i].position = (state[i].position + 1) % 26;
-            stepNext = atTurnover;
-        } else {
-            break;
-        }
+    const rightNotch = rotorInventory[state[0].rotorIdx].defaultTurnover;
+    const middleNotch = rotorInventory[state[1].rotorIdx].defaultTurnover;
+
+    const rightAtNotch = (state[0].position === rightNotch);
+    const middleAtNotch = (state[1].position === middleNotch);
+
+    // Authentic Enigma I double-stepping mechanism
+    if (middleAtNotch) {
+        state[2].position = (state[2].position + 1) % 26;
+        state[1].position = (state[1].position + 1) % 26;
+    } else if (rightAtNotch) {
+        state[1].position = (state[1].position + 1) % 26;
     }
+
+    state[0].position = (state[0].position + 1) % 26;
 }
 
 function toggleTheme() {
@@ -337,6 +468,53 @@ function clearTape() {
     saveState();
 }
 
+function copyTape() {
+    const tape = document.getElementById('messageTape');
+    const copyBtn = document.getElementById('copyBtn');
+    if (!tape) return;
+    const text = tape.innerText.trim();
+    if (!text || text === "|") return;
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+            if (!copyBtn) return;
+            copyBtn.innerText = translations[currentLang]["copied-btn"];
+            setTimeout(() => {
+                copyBtn.innerText = translations[currentLang]["copy-btn"];
+            }, 1500);
+        });
+    }
+}
+
+function revealTopNav() {
+    const arrow = document.querySelector('.scroll-arrow');
+    const topNav = document.getElementById('topNav');
+    if (arrow) arrow.classList.add('controls-visible');
+    if (topNav) topNav.classList.add('nav-visible');
+}
+
+function updateActiveNavLink() {
+    const links = document.querySelectorAll('.top-nav-links a');
+    if (!links.length) return;
+    const scrollPos = window.scrollY + 140;
+    let currentId = 'welcome';
+
+    links.forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || !href.startsWith('#')) return;
+        const sec = document.getElementById(href.slice(1));
+        if (sec && sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+        }
+    });
+
+    links.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+    });
+}
+let introFinished = false;
+let subtitleIntervals = [];
+
 function toggleLanguage() {
     const langs = ['en', 'uk', 'pl'];
     let idx = langs.indexOf(currentLang);
@@ -346,6 +524,8 @@ function toggleLanguage() {
 }
 
 function updateLanguageUI() {
+    document.documentElement.lang = currentLang;
+
     const btn = document.getElementById('langBtn');
     if (btn) btn.innerText = translations[currentLang].btn;
 
@@ -357,8 +537,16 @@ function updateLanguageUI() {
         }
     });
 
-    // We don't re-run the whole intro animation, but we update the subtitle targets
-    // so if it's currently animating, it picks up the new target.
+    const subtitle1 = document.getElementById('heroSubtitle1');
+    const subtitle2 = document.getElementById('heroSubtitle2');
+    if (introFinished || subtitleIntervals.length > 0) {
+        subtitleIntervals.forEach(clearInterval);
+        subtitleIntervals = [];
+        introFinished = true;
+        if (subtitle1) subtitle1.textContent = translations[currentLang].subtitle1;
+        if (subtitle2) subtitle2.textContent = translations[currentLang].subtitle2;
+        revealTopNav();
+    }
 }
 
 function startDecipherEffect() {
@@ -402,10 +590,9 @@ function startDecipherEffect() {
                 const checkFinished = () => {
                     completed++;
                     if (completed === 2) {
-                        const arrow = document.querySelector('.scroll-arrow');
-                        const topControls = document.querySelector('.top-controls');
-                        if (arrow) arrow.classList.add('controls-visible');
-                        if (topControls) topControls.classList.add('controls-visible');
+                        introFinished = true;
+                        subtitleIntervals = [];
+                        revealTopNav();
                     }
                 };
 
@@ -445,10 +632,120 @@ function startSubtitleEffect(element, target, callback) {
             if (callback) callback();
         }
     }, intervalTime);
+    subtitleIntervals.push(interval);
 }
 
+// Gallery Filtering & Lightbox
+let lightboxItems = [];
+let lightboxIndex = 0;
+
+function filterGallery(category) {
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === category);
+    });
+
+    document.querySelectorAll('#galleryGrid .gallery-item').forEach(item => {
+        const match = (category === 'all' || item.dataset.category === category);
+        item.classList.toggle('hidden', !match);
+    });
+}
+
+function getVisibleGalleryItems() {
+    return Array.from(document.querySelectorAll('#galleryGrid .gallery-item:not(.hidden)'));
+}
+
+function openLightbox(triggerBtn) {
+    const dialog = document.getElementById('lightbox');
+    if (!dialog) return;
+
+    const item = triggerBtn.closest('.gallery-item');
+    lightboxItems = getVisibleGalleryItems();
+    lightboxIndex = Math.max(0, lightboxItems.indexOf(item));
+
+    renderLightbox();
+    if (!dialog.open) {
+        dialog.showModal();
+    }
+}
+
+function renderLightbox() {
+    const item = lightboxItems[lightboxIndex];
+    if (!item) return;
+
+    const img = item.querySelector('img');
+    const caption = item.querySelector('figcaption');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbCaption = document.getElementById('lightboxCaption');
+    const lbCounter = document.getElementById('lightboxCounter');
+
+    if (lbImg && img) {
+        lbImg.src = img.getAttribute('src');
+        lbImg.alt = img.alt;
+    }
+    if (lbCaption) {
+        lbCaption.textContent = caption ? caption.textContent : '';
+    }
+    if (lbCounter) {
+        lbCounter.textContent = `${lightboxIndex + 1} / ${lightboxItems.length}`;
+    }
+}
+
+function stepLightbox(delta) {
+    if (!lightboxItems.length) return;
+    lightboxIndex = (lightboxIndex + delta + lightboxItems.length) % lightboxItems.length;
+    renderLightbox();
+}
+
+function closeLightbox() {
+    const dialog = document.getElementById('lightbox');
+    if (dialog && dialog.open) {
+        dialog.close();
+    }
+}
+
+(function initLightboxEvents() {
+    const dialog = document.getElementById('lightbox');
+    if (!dialog) return;
+
+    dialog.addEventListener('click', (e) => {
+        if (e.target === dialog) {
+            closeLightbox();
+        }
+    });
+
+    let touchStartX = 0;
+    dialog.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    dialog.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(dx) > 40) {
+            stepLightbox(dx < 0 ? 1 : -1);
+        }
+    }, { passive: true });
+})();
+
 document.addEventListener('keydown', (e) => {
+    const dialog = document.getElementById('lightbox');
+    if (dialog && dialog.open) {
+        if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            stepLightbox(1);
+        } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            stepLightbox(-1);
+        }
+        return;
+    }
+
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
     const key = e.key.toUpperCase();
+    if (!/^[A-Z]$/.test(key)) return;
+
     const button = document.getElementById(key);
     if (button) {
         keyPress(button);
@@ -462,16 +759,23 @@ window.onload = () => {
     loadState();
     updateThemeIcon();
     updateRotorUI();
+    updateActiveNavLink();
     startDecipherEffect();
 };
 
 window.onscroll = () => {
     const homeBtn = document.getElementById('homeBtn');
-    if (!homeBtn) return;
-
-    if (window.scrollY > 300) {
-        homeBtn.classList.add('visible');
-    } else {
-        homeBtn.classList.remove('visible');
+    if (homeBtn) {
+        if (window.scrollY > 300) {
+            homeBtn.classList.add('visible');
+        } else {
+            homeBtn.classList.remove('visible');
+        }
     }
+
+    if (window.scrollY > 100) {
+        revealTopNav();
+    }
+
+    updateActiveNavLink();
 };
