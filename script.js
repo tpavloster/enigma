@@ -510,6 +510,35 @@ function revealTopNav() {
     if (topNav) topNav.classList.add('nav-visible');
 }
 
+function toggleMobileMenu() {
+    const topNav = document.getElementById('topNav');
+    const toggleBtn = document.getElementById('menuToggle');
+    if (!topNav) return;
+    const isOpen = topNav.classList.toggle('mobile-open');
+    if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', String(isOpen));
+        toggleBtn.textContent = isOpen ? '×' : '☰';
+    }
+}
+
+function closeMobileMenu() {
+    const topNav = document.getElementById('topNav');
+    const toggleBtn = document.getElementById('menuToggle');
+    if (!topNav || !topNav.classList.contains('mobile-open')) return;
+    topNav.classList.remove('mobile-open');
+    if (toggleBtn) {
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        toggleBtn.textContent = '☰';
+    }
+}
+
+document.addEventListener('click', (e) => {
+    const topNav = document.getElementById('topNav');
+    if (topNav && topNav.classList.contains('mobile-open') && !topNav.contains(e.target)) {
+        closeMobileMenu();
+    }
+});
+
 function updateActiveNavLink() {
     const links = document.querySelectorAll('.top-nav-links a');
     if (!links.length) return;
@@ -744,6 +773,10 @@ function closeLightbox() {
 })();
 
 document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        closeMobileMenu();
+    }
+
     const dialog = document.getElementById('lightbox');
     if (dialog && dialog.open) {
         if (e.key === 'ArrowRight') {
